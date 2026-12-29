@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Audio Ally</title>
+<meta name="description" content="A music player you can use in the browser: scratch a record, make beats, play a guessing game and add your own songs.">
+<meta property="og:title" content="Audio Ally"><meta property="og:description" content="A music player you can use in the browser: scratch a record, make beats, play a guessing game and add your own songs.">
+<meta property="og:image" content="https://jissxabrahm.github.io/Audio-Ally/docs/landing.png"><meta property="og:url" content="https://jissxabrahm.github.io/Audio-Ally/"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0c0c0c">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/icon-192.png"><link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="css/style.css">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+</head>
+<body>
+<div class="stage">
+ <canvas id="bgc" aria-hidden="true"></canvas>
+ <section class="side l" aria-label="Now playing"><small><b id="sds">Ready to play</b><span aria-hidden="true"><i></i><i></i><i></i></span></small><h2 id="sdt"></h2><div id="sda"></div><p id="sdl"></p></section>
+ <div class="phone"><div class="app" id="app">
+  <main class="view" id="view"></main>
+
+
+  <div class="mini" id="mini">
+   <button class="open" data-a="player" aria-label="Open player"><span id="mcv"></span><span><b id="mt"></b><small id="ma"></small></span></button>
+   <button class="ic pp" data-a="toggle" aria-label="Play"></button><button class="ic" data-a="next" data-i="next" aria-label="Next song"></button><i id="mbar"></i>
+  </div>
+
+  <section class="layer player" id="player" aria-label="Player">
+   <div id="pbg" aria-hidden="true"></div><canvas id="viz" aria-hidden="true"></canvas>
+   <div class="top"><button class="ic" data-a="close" data-i="down" aria-label="Close player"></button><div class="from"><small>Playing from</small><b id="palb"></b></div><button class="ic" data-a="extra" data-i="dots" aria-label="More options"></button></div>
+   <div class="cover" id="pcv"></div>
+   <div class="title" id="pt"></div>
+   <div class="acts"><button class="ic" id="vin" data-a="vinyl" data-i="disc" aria-label="Record mode"></button><button class="ic" data-a="share" data-i="share" aria-label="Share"></button><button class="pill" data-a="lyrics">Lyrics</button><button class="ic" id="like" data-a="like" aria-label="Add to library"></button><button class="ic" id="fxb" data-a="fx" data-i="fx" aria-label="Sound"></button></div>
+   <div class="deck">
+    <svg viewBox="0 0 340 150" id="deck" role="slider" tabindex="0" aria-label="Song position" aria-valuemin="0">
+     <path class="rail" d="M4 78H108A62 62 0 0 1 232 78H336"/><path class="done" id="done" pathLength="100" d="M4 78H108A62 62 0 0 1 232 78H336"/>
+     <circle id="dot" r="6" fill="#ff1f1f"/><text id="now" x="4" y="66">0:00</text><text id="end" x="336" y="66" text-anchor="end">0:00</text>
+     <path class="hit" id="hit" d="M4 78H108A62 62 0 0 1 232 78H336"/>
+    </svg>
+    <button class="ic" id="shuf" style="left:0" data-a="shuffle" data-i="shuffle" aria-label="Shuffle"></button><button class="ic" style="left:17%" data-a="prev" data-i="prev" aria-label="Previous song"></button>
+    <button class="big pp" data-a="toggle" aria-label="Play"></button>
+    <button class="ic" style="right:17%" data-a="next" data-i="next" aria-label="Next song"></button><button class="ic" id="rep" style="right:0" data-a="repeat" data-i="repeat" aria-label="Repeat"></button>
+   </div>
+   <button class="mark" id="pmark" data-a="partist"></button>
+  </section>
+
+  <section class="layer sheet" id="sheet" aria-label="Details"></section>
+  <div class="drawer" id="drawer" data-a="shut"><nav aria-label="Profile menu">
+   <div class="who" id="who"></div>
+   <button data-a="go" data-v="new"><span data-i="bolt"></span>What’s new</button>
+   <button data-a="go" data-v="mix"><span data-i="spark"></span>Your mix</button>
+   <button data-a="go" data-v="pls"><span data-i="list"></span>Playlists</button>
+   <button data-a="go" data-v="quiz"><span data-i="game"></span>Guess the song</button>
+   <button data-a="amb"><span data-i="rain"></span>Ambience</button>
+   <button data-a="go" data-v="beat"><span data-i="grid"></span>Make a beat</button>
+   <button data-a="go" data-v="stats"><span data-i="bars"></span>Your stats</button>
+   <button data-a="go" data-v="library"><span data-i="heart"></span>Your library</button>
+   <button data-a="go" data-v="history"><span data-i="clock"></span>History</button>
+   <button data-a="go" data-v="logins"><span data-i="user"></span>Login history</button>
+   <button data-a="go" data-v="upload"><span data-i="cloud"></span>Upload your song</button>
+   <button data-a="go" data-v="settings"><span data-i="gear"></span>Settings</button>
+   <button data-a="logout"><span data-i="out"></span>Switch user</button>
+  </nav></div>
+  <section id="login" hidden aria-label="Sign in"><div class="lava" id="lava"></div><h1 id="lhi">Who’s listening?</h1>
+   <form data-f="login"><input id="uname" maxlength="40" autocomplete="name" placeholder="Your name" aria-label="Your name"><button>Continue</button></form>
+   <h2>Or pick a profile</h2><div class="pros" id="pros"></div><h2 id="lgh">Recent logins</h2><div class="logs" id="lgs"></div><p>No password needed. Each profile keeps its own songs, playlists and stats on this device.</p></section>
+  <section id="land" aria-label="Welcome"><span class="blob"></span><span class="blob"></span>
+   <h1 class="word" id="word" aria-label="Audio Ally"></h1><p class="by">Designed by Jiss Abraham</p>
+   <div class="lrec"><span class="ring"></span><span class="ring"></span><div class="roll"><div class="plate"></div></div>
+    <button data-a="enter" id="enter"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.500v15a1 1 0 0 0 1.500.8l12-7.500a1 1 0 0 0 0-1.600l-12-7.500A1 1 0 0 0 7 4.500z"/></svg>Start<br>listening</button>
+    <svg class="larm" viewBox="0 0 100 170" aria-hidden="true"><path d="M78 20v78L46 150" fill="none" stroke="#f4f4f4" stroke-width="6" stroke-linejoin="round"/><circle cx="78" cy="20" r="15" fill="#777"/><circle cx="78" cy="20" r="6" fill="#222"/><path d="m50 138 9 6-13 20-10-6z" fill="#ff2d2d"/></svg>
+   </div></section>
+  <div class="frost" aria-hidden="true"></div>
+  <div class="status" aria-hidden="true"><span id="clk"></span><svg viewBox="0 0 46 14" fill="currentColor"><path d="M8 13 5.800 10.600a3.200 3.200 0 0 1 4.400 0zM3.600 8.300a6.300 6.300 0 0 1 8.800 0L11 9.800a4.300 4.300 0 0 0-6 0zM1 5.500a10 10 0 0 1 14 0L13.600 7A8 8 0 0 0 2.400 7z"/><rect x="20" y="2" width="22" height="11" rx="3"/><rect x="43" y="5.500" width="2" height="4" rx="1"/></svg></div><div class="homebar"></div>
+  <div class="toast" id="toast" role="status"></div>
+ </div></div>
+ <section class="side r" id="sdr" aria-label="Up next"><small>Up next</small><div class="fan" id="fan"></div><p id="sdn"></p></section>
+</div>
+<section id="show" hidden aria-label="Stage mode"><canvas id="scv" aria-hidden="true"></canvas><div class="shead"><span class="ic"></span><b id="sname"></b><button class="ic" data-a="unstage" data-i="x" aria-label="Leave stage mode"></button></div><div id="sline"></div><div class="sctl"><button class="ic" data-a="prev" data-i="prev" aria-label="Previous song"></button><button class="ic pp" data-a="toggle" aria-label="Play"></button><button class="ic" data-a="next" data-i="next" aria-label="Next song"></button></div></section>
+<audio id="au" preload="auto"></audio>
+
+<script src="js/app.js"></script>
+</body>
+</html>
