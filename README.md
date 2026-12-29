@@ -2,9 +2,10 @@
 
 A music player that started as my Figma concept and now runs in the browser. You can scratch the record, build a beat, play a guessing game with the songs, or add your own music.
 
-**[Open the live app](https://jissxabrahm.github.io/Audio-Ally/)**
+<p align="center">
+  <img src="bah.svg" alt="pulsefetch: live system stats for your terminal" width="100%">
+</p>
 
-![Audio Ally opening, signing in and showing the home screen](docs/demo.gif)
 
 It is plain HTML, CSS and JavaScript: no framework, no build step and no libraries.
 
@@ -102,6 +103,11 @@ To change the demo catalogue, edit `ARTISTS`, `ALBUMS` and `TR` near the top of 
 - [ ] Search a real catalogue through the Jamendo API
 - [ ] Accounts that work across devices
 - [ ] Smarter recommendations from listening history
+
+
+**[Open the live app](https://jissxabrahm.github.io/Audio-Ally/)**
+
+![Audio Ally opening, signing in and showing the home screen](docs/demo.gif)
 
 ## Credits
 
