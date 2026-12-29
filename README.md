@@ -1,11 +1,10 @@
-# Audio Ally
-
-A music player that started as my Figma concept and now runs in the browser. You can scratch the record, build a beat, play a guessing game with the songs, or add your own music.
-
 <p align="center">
   <img src="nnn.svg" alt="pulsefetch: live system stats for your terminal" width="100%">
 </p>
 
+# Audio Ally
+
+A music player that started as my Figma concept and now runs in the browser. You can scratch the record, build a beat, play a guessing game with the songs, or add your own music.
 
 It is plain HTML, CSS and JavaScript: no framework, no build step and no libraries.
 
