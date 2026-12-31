@@ -1,5 +1,5 @@
   <p align="center">      
-  <img src="nnn.svg" alt="pulsefetch: live system stats for your terminal" width="100%">     
+   <img src="nnn.svg" alt="pulsefetch: live system stats for your terminal" width="100%">     
    </p>
 
 # Audio Ally
