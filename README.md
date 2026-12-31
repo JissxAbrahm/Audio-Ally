@@ -12,6 +12,7 @@ It is plain HTML, CSS and JavaScript: no framework, no build step and no librari
 
 **Listening**
 
+
 - Curved progress line over the play button that you can drag to seek
 - Record mode: the cover becomes a spinning record you can scratch
 - Synced lyrics, shuffle, repeat, sleep timer and three visualizers
