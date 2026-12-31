@@ -10,7 +10,6 @@ A music player that started as my Figma concept and now runs in the browser. You
 It is plain HTML, CSS and JavaScript: no framework, no build step and no libraries.
 
 ## What it does
-
 **Listening**
 
 - Curved progress line over the play button that you can drag to seek
