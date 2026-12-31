@@ -10,6 +10,7 @@ It is plain HTML, CSS and JavaScript: no framework, no build step and no librari
 
 
 ## What it does
+
 **Listening**
 
 - Curved progress line over the play button that you can drag to seek
