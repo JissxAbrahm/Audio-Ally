@@ -19,7 +19,6 @@ It is plain HTML, CSS and JavaScript: no framework, no build step and no librari
 - Sound panel with presets, bass, mids, treble, speed, slowed pitch and 8D audio
 - Stage mode: a full-screen light show that follows the beat
 
-
 **Making and playing**
 
 - Beat maker with 16 steps and six sounds; save a beat and it becomes a song
